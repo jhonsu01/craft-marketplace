@@ -1,6 +1,6 @@
 {
   "name": "materialcraft-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Make PBR materials with the MaterialCraft app installed on Windows, macOS or Linux: materials from a photo or from values, cooking of Substance Designer .sbs and .mcraft packages into texture maps, portable .mcmat materials and 3D renders. Not affiliated with MaterialCraft or Storytold.",
   "author": {
     "name": "Jhon Supelano",
