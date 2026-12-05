@@ -30,6 +30,7 @@
 | **TextureCraft Bridge** (`texturecraft-mcp-server`) | 3D テクスチャリング：メッシュへの塗りつぶし・パターン・内蔵マテリアル・画像・デカール、ベイクマップ。glTF・Unreal・Unity・Blender・Godot 向けテクスチャ。glb、obj、usdz | [TextureCraft](https://github.com/storytold/texturecraft) + Node.js ≥ 20 |
 | **MaterialCraft Bridge** (`materialcraft-mcp-server`) | PBR マテリアル：写真や数値から作成、Substance Designer の .sbs をテクスチャマップに計算、.mcmat、3D レンダリング | [MaterialCraft](https://github.com/storytold/materialcraft) + Node.js ≥ 20 |
 | **MailCraft Bridge** (`mailcraft-mcp-server`) | メールファイル：メールボックス・.eml・.mbox・Outlook の .pst を読んで検索、カレンダーと連絡先、形式の変換、.eml の下書き。送信はしません | [MailCraft](https://github.com/UCSLabs/mailcraft) + Node.js ≥ 20 |
+| **Parametric CAD Bridge** (`parametric-cad-mcp-server`) | SolidCraft によるパラメトリック 3D CAD：パラメーターとフィーチャー（ボックス、穴、フィレット、シェル、スケッチ、パターン）、パラメーターで編集。STEP、STL、3MF、OBJ、GLB | [SolidCraft](https://github.com/tangency-labs/solidcraft) + Node.js ≥ 20 |
 
 ## Codex へのインストール
 
@@ -107,6 +108,10 @@ codex plugin add materialcraft-mcp-server@craft
 codex plugin add mailcraft-mcp-server@craft
 ```
 
+```bash
+codex plugin add parametric-cad-mcp-server@craft
+```
+
 プラグインはローカルの Node.js サーバーを起動するため、`PATH` に Node.js ≥ 20 が必要です。アプリが標準のフォルダーにない場合は、その変数（例：`DESIGNCRAFT_DIR`）をシステムの環境変数として設定してください。
 
 ## DeepSeek Harness
@@ -177,6 +182,10 @@ github:jhonsu01/craft-marketplace#path:/plugins/materialcraft-mcp-server
 github:jhonsu01/craft-marketplace#path:/plugins/mailcraft-mcp-server
 ```
 
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/parametric-cad-mcp-server
+```
+
 Harness はまだプラグインを自動更新しません。更新するにはアンインストールして再インストールしてください。
 
 ## 更新
@@ -211,6 +220,7 @@ Claude Desktop、SunsamCode など `.mcpb` に対応したアプリ：各コネ�
 - **TextureCraft Bridge**: [texturecraft-mcp-server.mcpb](https://github.com/jhonsu01/texturecraft-mcp-server/releases/latest/download/texturecraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/texturecraft-mcp-server)
 - **MaterialCraft Bridge**: [materialcraft-mcp-server.mcpb](https://github.com/jhonsu01/materialcraft-mcp-server/releases/latest/download/materialcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/materialcraft-mcp-server)
 - **MailCraft Bridge**: [mailcraft-mcp-server.mcpb](https://github.com/jhonsu01/mailcraft-mcp-server/releases/latest/download/mailcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/mailcraft-mcp-server)
+- **Parametric CAD Bridge**: [parametric-cad-mcp-server.mcpb](https://github.com/jhonsu01/parametric-cad-mcp-server/releases/latest/download/parametric-cad-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/parametric-cad-mcp-server)
 
 ## ライセンス
 

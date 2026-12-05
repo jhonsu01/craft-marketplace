@@ -30,6 +30,7 @@
 | **TextureCraft Bridge** (`texturecraft-mcp-server`) | Texturizado 3D: rellenos, patrones, materiales integrados, imágenes y calcomanías sobre tus mallas, mapas horneados; texturas para glTF, Unreal, Unity, Blender, Godot; glb, obj, usdz | [TextureCraft](https://github.com/storytold/texturecraft) + Node.js ≥ 20 |
 | **MaterialCraft Bridge** (`materialcraft-mcp-server`) | Materiales PBR: a partir de una foto o de valores, paquetes .sbs de Substance Designer convertidos en mapas de textura, .mcmat, renders 3D | [MaterialCraft](https://github.com/storytold/materialcraft) + Node.js ≥ 20 |
 | **MailCraft Bridge** (`mailcraft-mcp-server`) | Archivos de correo: leer y buscar buzones, .eml, .mbox y .pst de Outlook, calendarios y contactos, convertir entre formatos, borradores como .eml; nunca envía | [MailCraft](https://github.com/UCSLabs/mailcraft) + Node.js ≥ 20 |
+| **Parametric CAD Bridge** (`parametric-cad-mcp-server`) | CAD 3D paramétrico con SolidCraft: parámetros y operaciones (cajas, agujeros, redondeos, vaciados, croquis, patrones), edición por parámetros; STEP, STL, 3MF, OBJ, GLB | [SolidCraft](https://github.com/tangency-labs/solidcraft) + Node.js ≥ 20 |
 
 ## Instalar en Codex
 
@@ -107,6 +108,10 @@ codex plugin add materialcraft-mcp-server@craft
 codex plugin add mailcraft-mcp-server@craft
 ```
 
+```bash
+codex plugin add parametric-cad-mcp-server@craft
+```
+
 Los complementos arrancan un servidor local de Node.js, así que Node.js ≥ 20 debe estar en el `PATH`. Si una app no está en su carpeta estándar, define su variable (p. ej. `DESIGNCRAFT_DIR`) como variable de entorno del sistema.
 
 ## DeepSeek Harness
@@ -177,6 +182,10 @@ github:jhonsu01/craft-marketplace#path:/plugins/materialcraft-mcp-server
 github:jhonsu01/craft-marketplace#path:/plugins/mailcraft-mcp-server
 ```
 
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/parametric-cad-mcp-server
+```
+
 Harness aún no actualiza los plugins por sí solo: para actualizar, desinstala y vuelve a instalar.
 
 ## Actualizaciones
@@ -211,6 +220,7 @@ Claude Desktop, SunsamCode y otros programas `.mcpb`: descarga el `.mcpb` de la 
 - **TextureCraft Bridge**: [texturecraft-mcp-server.mcpb](https://github.com/jhonsu01/texturecraft-mcp-server/releases/latest/download/texturecraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/texturecraft-mcp-server)
 - **MaterialCraft Bridge**: [materialcraft-mcp-server.mcpb](https://github.com/jhonsu01/materialcraft-mcp-server/releases/latest/download/materialcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/materialcraft-mcp-server)
 - **MailCraft Bridge**: [mailcraft-mcp-server.mcpb](https://github.com/jhonsu01/mailcraft-mcp-server/releases/latest/download/mailcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/mailcraft-mcp-server)
+- **Parametric CAD Bridge**: [parametric-cad-mcp-server.mcpb](https://github.com/jhonsu01/parametric-cad-mcp-server/releases/latest/download/parametric-cad-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/parametric-cad-mcp-server)
 
 ## Licencia
 

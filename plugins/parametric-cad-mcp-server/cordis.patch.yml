@@ -1,0 +1,11 @@
+# DeepSeek Harness: run Parametric CAD Bridge through Harness's MCP client (tools appear as mcp__parametric-cad__<tool>).
+- insert:
+    - id: parametric-cad-bridge
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: parametric-cad
+        transport: stdio
+        command: node
+        args:
+          - !!js "process.getBuiltinModule('url').fileURLToPath(new URL('node_modules/parametric-cad-mcp-server/dist/bundle.cjs', baseUrl))"
+        toolCallTimeoutMs: 3600000

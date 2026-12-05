@@ -1,0 +1,50 @@
+{
+  "name": "parametric-cad-mcp-server",
+  "version": "1.0.0",
+  "description": "Model parametric 3D parts with the SolidCraft CAD app installed on Windows, macOS or Linux: parameters and features (boxes, cylinders, holes, fillets, shells, sketches, patterns), edits by parameter, STEP, STL, 3MF, OBJ and GLB export, measurements and pictures. Not affiliated with SolidCraft or Tangency Labs.",
+  "author": {
+    "name": "Jhon Supelano",
+    "url": "https://github.com/jhonsu01"
+  },
+  "homepage": "https://github.com/jhonsu01/parametric-cad-mcp-server",
+  "repository": "https://github.com/jhonsu01/parametric-cad-mcp-server",
+  "license": "Apache-2.0",
+  "keywords": [
+    "solidcraft",
+    "cad",
+    "3d",
+    "parametric",
+    "step",
+    "stl",
+    "3mf",
+    "3d-printing",
+    "mechanical",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Parametric CAD Bridge",
+    "shortDescription": "Model parametric 3D parts and export STEP and STL with your local SolidCraft",
+    "longDescription": "Model parts with the SolidCraft you already have installed on Windows, macOS or Linux (tested with 0.55.0 on Windows 11), the open-source parametric 3D CAD program by Tangency Labs.\n\n- **Create** parametric parts: named parameters (millimetres, degrees, expressions such as \"L/2 - 10\") and features run as one all-or-nothing batch: boxes, cylinders, holes, fillets, chamfers, shells, sketches with extrudes and revolves, patterns and mirrors.\n- **Check** the work: volume, area, mass and bounding box of each body after every build, and pictures from standard views (iso, front, top, side...).\n- **Edit** .sc designs and STEP parts by their parameters (the model rebuilds) and add features, saving a copy.\n- **Export** to STEP, STL, 3MF, OBJ and GLB, and convert STL meshes to STEP solids.\n- **Advanced**: read SolidCraft's modelling guide, run any of its engine commands and open designs in the SolidCraft app.\n\nThe connector drives SolidCraft's own headless engine (solidcraft-cli), confined to a private temporary folder for each job. Everything runs locally with no network access; originals are only read and files are never overwritten unless you ask. SolidCraft is an open-source project by Tangency Labs; this connector is not affiliated with or endorsed by them.",
+    "developerName": "Jhon Supelano",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/jhonsu01/parametric-cad-mcp-server",
+    "privacyPolicyURL": "https://github.com/jhonsu01/parametric-cad-mcp-server#safety",
+    "termsOfServiceURL": "https://github.com/jhonsu01/parametric-cad-mcp-server/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Model a 100 x 60 x 5 mm mounting plate with four M4 holes and export STEP and STL",
+      "Make this enclosure 20 mm longer and export it again",
+      "Convert this STL to a STEP solid"
+    ],
+    "brandColor": "#1D63C7",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": []
+  }
+}
