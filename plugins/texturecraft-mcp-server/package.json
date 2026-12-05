@@ -1,6 +1,6 @@
 {
   "name": "texturecraft-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for TextureCraft: fills, procedural patterns, built-in materials, projected pictures and decals on your meshes, baked mesh maps, and texture export for glTF, Unreal, Unity, Blender and Godot with the mesh, with TextureCraft's own engine, from Claude (Windows, macOS, Linux).",
   "license": "Apache-2.0",
   "private": true,
