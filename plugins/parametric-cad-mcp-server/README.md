@@ -159,7 +159,7 @@ claude mcp add solidcraft -- node "$PWD/dist/bundle.cjs"
 ```bash
 npm run build       # TypeScript + single-file bundle (dist/bundle.cjs)
 npm test            # unit tests (Windows, macOS and Linux path logic)
-npm run test:e2e    # 22 end-to-end checks over real MCP stdio (a synthetic plate)
+npm run test:e2e    # 27 end-to-end checks over real MCP stdio (a synthetic plate)
 npm run pack:mcpb   # parametric-cad-mcp-server.mcpb
 npm run pack:codex  # Codex / DeepSeek Harness plugin zip
 ```

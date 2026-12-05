@@ -1,6 +1,6 @@
 {
   "name": "parametric-cad-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Model parametric 3D parts with the SolidCraft CAD app installed on Windows, macOS or Linux: parameters and features (boxes, cylinders, holes, fillets, shells, sketches, patterns), edits by parameter, STEP, STL, 3MF, OBJ and GLB export, measurements and pictures. Not affiliated with SolidCraft or Tangency Labs.",
   "author": {
     "name": "Jhon Supelano",
