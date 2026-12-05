@@ -135,6 +135,66 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "figcraft-mcp-server",
+      "source": {
+        "source": "local",
+        "path": "./plugins/figcraft-mcp-server"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "anicraft-mcp-server",
+      "source": {
+        "source": "local",
+        "path": "./plugins/anicraft-mcp-server"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "texturecraft-mcp-server",
+      "source": {
+        "source": "local",
+        "path": "./plugins/texturecraft-mcp-server"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "materialcraft-mcp-server",
+      "source": {
+        "source": "local",
+        "path": "./plugins/materialcraft-mcp-server"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "mailcraft-mcp-server",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mailcraft-mcp-server"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }

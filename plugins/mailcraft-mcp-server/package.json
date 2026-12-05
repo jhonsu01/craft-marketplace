@@ -1,0 +1,18 @@
+{
+  "name": "mailcraft-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for MailCraft: messages of mailboxes, .eml, .mbox and Outlook .pst files, calendars and contacts, conversion between .mailcraft, .mbox, .eml, .ics and .vcf, and drafts saved as .eml, with MailCraft's own engine, from Claude (Windows, macOS, Linux).",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "mcp"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

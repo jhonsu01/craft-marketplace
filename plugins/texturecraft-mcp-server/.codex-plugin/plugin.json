@@ -1,0 +1,52 @@
+{
+  "name": "texturecraft-mcp-server",
+  "version": "1.0.0",
+  "description": "Texture 3D models with the TextureCraft app installed on Windows, macOS or Linux: fills, procedural patterns, built-in materials, projected pictures and decals on your meshes, baked mesh maps, and texture export for glTF, Unreal, Unity, Blender and Godot with the mesh. Not affiliated with TextureCraft or Storytold.",
+  "author": {
+    "name": "Jhon Supelano",
+    "url": "https://github.com/jhonsu01"
+  },
+  "homepage": "https://github.com/jhonsu01/texturecraft-mcp-server",
+  "repository": "https://github.com/jhonsu01/texturecraft-mcp-server",
+  "license": "Apache-2.0",
+  "keywords": [
+    "texturecraft",
+    "texturing",
+    "3d",
+    "pbr",
+    "materials",
+    "baking",
+    "gltf",
+    "unreal",
+    "unity",
+    "blender",
+    "godot",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "TextureCraft Bridge",
+    "shortDescription": "Texture 3D models and export game-ready maps with your local TextureCraft",
+    "longDescription": "Texture 3D models with the TextureCraft you already have installed on Windows, macOS or Linux (tested with 0.6.1 on Windows 11), the open-source, Substance Painter-class 3D texture painter.\n\n- **Texture** built-in meshes, your glb, gltf, fbx, obj, usd, abc, ply or stl files, or .tcraft projects with layers: fills (colour, roughness, metallic, procedural patterns such as grunge on height), built-in materials (metals, woods, plastics, rust...) or .tcmat / .mcmat / .mcraft files, projected pictures and decals.\n- **Bake** mesh maps (ambient occlusion, curvature, thickness, normals) on the GPU when there is one.\n- **Export** textures with engine presets (glTF PBR, Unreal, Unity HDRP / Standard, Blender, Godot, OpenPBR, separate maps) and the mesh with its textures (glb, obj, usdz, usda, usdc).\n- **Render** the model from any angle, real-time or path traced, or its UV layout.\n- **Advanced**: run any of TextureCraft's engine commands and open projects in the TextureCraft app.\n\nThe connector drives TextureCraft's own headless engine (texturecraft-cli), confined to a private temporary folder for each job. Everything runs locally with no network access; originals are only read and files are never overwritten unless you ask. TextureCraft is an open-source project by Storytold; this connector is not affiliated with or endorsed by them.",
+    "developerName": "Jhon Supelano",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/jhonsu01/texturecraft-mcp-server",
+    "privacyPolicyURL": "https://github.com/jhonsu01/texturecraft-mcp-server#safety",
+    "termsOfServiceURL": "https://github.com/jhonsu01/texturecraft-mcp-server/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Texture this crate.glb with painted metal and rust and export glTF textures",
+      "Bake ambient occlusion and curvature for this mesh and export Unreal maps",
+      "Render this .tcraft project from the front and the side"
+    ],
+    "brandColor": "#C4622A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": []
+  }
+}

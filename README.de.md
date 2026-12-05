@@ -25,6 +25,11 @@
 | **SoundCraft Bridge** (`soundcraft-mcp-server`) | Musik und Audio: Mehrspur-Songs aus Audiodateien und Synth- oder Drum-Noten, Effekte, Busse, Mixdowns mit LUFS, Stems, MIDI, Audiobearbeitung; WAV, AIFF, FLAC | [SoundCraft](https://github.com/storytold/soundcraft) + Node.js ≥ 20 |
 | **DeckCraft Bridge** (`deckcraft-mcp-server`) | Präsentationen: Folien mit Aufzählungen, Bildern, Diagrammen, Tabellen und Notizen, Designs, Übergänge, Suchen und Ersetzen; PowerPoint-pptx, pdf, Bilder | [DeckCraft](https://github.com/storytold/deckcraft) + Node.js ≥ 20 |
 | **GridCraft Bridge** (`gridcraft-mcp-server`) | Tabellen: Blätter mit lebenden Formeln, Tabellen, Formate, bedingte Formatierung, Diagramme und PivotTables, berechnete Werte; xlsx, csv, json, html, pdf | [GridCraft](https://github.com/storytold/gridcraft) + Node.js ≥ 20 |
+| **FigCraft Bridge** (`figcraft-mcp-server`) | Oberflächendesign: Frames mit Auto-Layout, Text, Formen, Komponenten und Instanzen, Design-Review mit Korrekturen; PNG, JPG, SVG, PDF, WEBP, .figcraft | [FigCraft](https://github.com/storytold/figcraft) + Node.js ≥ 20 |
+| **AniCraft Bridge** (`anicraft-mcp-server`) | 2D-Animation: Formen und Text mit weichen Tweens zwischen Schlüsselbildern, Animate-.fla-Dateien; GIF, MP4, WebM, APNG, WebP, HTML, Lottie, Sprite-Sheets | [AniCraft](https://github.com/storytold/anicraft) + Node.js ≥ 20 |
+| **TextureCraft Bridge** (`texturecraft-mcp-server`) | 3D-Texturierung: Füllungen, Muster, eingebaute Materialien, Bilder und Decals auf Ihren Meshes, gebackene Maps; Texturen für glTF, Unreal, Unity, Blender, Godot; glb, obj, usdz | [TextureCraft](https://github.com/storytold/texturecraft) + Node.js ≥ 20 |
+| **MaterialCraft Bridge** (`materialcraft-mcp-server`) | PBR-Materialien: aus einem Foto oder aus Werten, Substance-Designer-.sbs-Pakete als Texture-Maps berechnet, .mcmat, 3D-Renderings | [MaterialCraft](https://github.com/storytold/materialcraft) + Node.js ≥ 20 |
+| **MailCraft Bridge** (`mailcraft-mcp-server`) | Maildateien: Postfächer, .eml, .mbox und Outlook-.pst lesen und durchsuchen, Kalender und Kontakte, zwischen Formaten umwandeln, Entwürfe als .eml; sendet nie | [MailCraft](https://github.com/UCSLabs/mailcraft) + Node.js ≥ 20 |
 
 ## In Codex installieren
 
@@ -82,6 +87,26 @@ codex plugin add deckcraft-mcp-server@craft
 codex plugin add gridcraft-mcp-server@craft
 ```
 
+```bash
+codex plugin add figcraft-mcp-server@craft
+```
+
+```bash
+codex plugin add anicraft-mcp-server@craft
+```
+
+```bash
+codex plugin add texturecraft-mcp-server@craft
+```
+
+```bash
+codex plugin add materialcraft-mcp-server@craft
+```
+
+```bash
+codex plugin add mailcraft-mcp-server@craft
+```
+
 Die Plugins starten einen lokalen Node.js-Server, daher muss Node.js ≥ 20 im `PATH` liegen. Liegt eine App nicht in ihrem Standardordner, setzen Sie ihre Variable (z. B. `DESIGNCRAFT_DIR`) als Systemumgebungsvariable.
 
 ## DeepSeek Harness
@@ -132,6 +157,26 @@ github:jhonsu01/craft-marketplace#path:/plugins/deckcraft-mcp-server
 github:jhonsu01/craft-marketplace#path:/plugins/gridcraft-mcp-server
 ```
 
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/figcraft-mcp-server
+```
+
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/anicraft-mcp-server
+```
+
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/texturecraft-mcp-server
+```
+
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/materialcraft-mcp-server
+```
+
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/mailcraft-mcp-server
+```
+
 Harness aktualisiert Plugins noch nicht selbst: Zum Aktualisieren deinstallieren und neu installieren.
 
 ## Updates
@@ -161,6 +206,11 @@ Claude Desktop, SunsamCode und andere `.mcpb`-Programme: Die `.mcpb` aus dem neu
 - **SoundCraft Bridge**: [soundcraft-mcp-server.mcpb](https://github.com/jhonsu01/soundcraft-mcp-server/releases/latest/download/soundcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/soundcraft-mcp-server)
 - **DeckCraft Bridge**: [deckcraft-mcp-server.mcpb](https://github.com/jhonsu01/deckcraft-mcp-server/releases/latest/download/deckcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/deckcraft-mcp-server)
 - **GridCraft Bridge**: [gridcraft-mcp-server.mcpb](https://github.com/jhonsu01/gridcraft-mcp-server/releases/latest/download/gridcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/gridcraft-mcp-server)
+- **FigCraft Bridge**: [figcraft-mcp-server.mcpb](https://github.com/jhonsu01/figcraft-mcp-server/releases/latest/download/figcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/figcraft-mcp-server)
+- **AniCraft Bridge**: [anicraft-mcp-server.mcpb](https://github.com/jhonsu01/anicraft-mcp-server/releases/latest/download/anicraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/anicraft-mcp-server)
+- **TextureCraft Bridge**: [texturecraft-mcp-server.mcpb](https://github.com/jhonsu01/texturecraft-mcp-server/releases/latest/download/texturecraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/texturecraft-mcp-server)
+- **MaterialCraft Bridge**: [materialcraft-mcp-server.mcpb](https://github.com/jhonsu01/materialcraft-mcp-server/releases/latest/download/materialcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/materialcraft-mcp-server)
+- **MailCraft Bridge**: [mailcraft-mcp-server.mcpb](https://github.com/jhonsu01/mailcraft-mcp-server/releases/latest/download/mailcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/mailcraft-mcp-server)
 
 ## Lizenz
 

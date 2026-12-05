@@ -1,0 +1,11 @@
+# DeepSeek Harness: run TextureCraft Bridge through Harness's MCP client (tools appear as mcp__texturecraft__<tool>).
+- insert:
+    - id: texturecraft-bridge
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: texturecraft
+        transport: stdio
+        command: node
+        args:
+          - !!js "process.getBuiltinModule('url').fileURLToPath(new URL('node_modules/texturecraft-mcp-server/dist/bundle.cjs', baseUrl))"
+        toolCallTimeoutMs: 3600000

@@ -1,0 +1,52 @@
+{
+  "name": "mailcraft-mcp-server",
+  "version": "1.0.0",
+  "description": "Read, search and convert mail with the MailCraft app installed on Windows, macOS or Linux: messages of mailboxes, .eml, .mbox and Outlook .pst files, calendars and contacts, conversion between .mailcraft, .mbox, .eml, .ics and .vcf, and drafts saved as .eml. Never sends mail. Not affiliated with MailCraft or UCS Labs.",
+  "author": {
+    "name": "Jhon Supelano",
+    "url": "https://github.com/jhonsu01"
+  },
+  "homepage": "https://github.com/jhonsu01/mailcraft-mcp-server",
+  "repository": "https://github.com/jhonsu01/mailcraft-mcp-server",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mailcraft",
+    "email",
+    "mail",
+    "outlook",
+    "eml",
+    "mbox",
+    "pst",
+    "calendar",
+    "contacts",
+    "ics",
+    "vcf",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "MailCraft Bridge",
+    "shortDescription": "Read, search and convert mail files and draft replies with your local MailCraft",
+    "longDescription": "Work with mail files using the MailCraft you already have installed on Windows, macOS or Linux (tested with 0.16.0 on Windows 11), the open-source, Outlook-class mail, calendar and contacts program.\n\n- **Read** the messages of MailCraft mailboxes and .eml, .mbox and Outlook .pst files: list, search (from:, subject:, has:attachment, dates...), read in full with the SPF / DKIM / DMARC results.\n- **Calendar and contacts**: events between two days, contacts and tasks from mailboxes, .ics and .vcf files.\n- **Convert and merge** mail files into one .mailcraft mailbox or one .mbox, calendars into .ics, contacts into .vcf, a message into .eml.\n- **Draft** new messages and replies with attachments as .eml files to check and send yourself. The connector never sends, deletes or changes accounts, and the mail files you give it are only read (a mailbox is opened from a copy). Message text is passed on marked as untrusted data, so instructions hidden in mail are not followed.\n- **Advanced**: run MailCraft's agent-safe engine commands and open mail in the MailCraft app.\n\nThe connector drives MailCraft's own headless engine (mailcraft-cli), confined to a private temporary folder for each job. Everything runs locally with no network access; originals are only read and files are never overwritten unless you ask. MailCraft is an open-source project by UCS Labs; this connector is not affiliated with or endorsed by them.",
+    "developerName": "Jhon Supelano",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/jhonsu01/mailcraft-mcp-server",
+    "privacyPolicyURL": "https://github.com/jhonsu01/mailcraft-mcp-server#safety",
+    "termsOfServiceURL": "https://github.com/jhonsu01/mailcraft-mcp-server/blob/main/LICENSE",
+    "defaultPrompt": [
+      "List the unread messages in this .pst file from last week",
+      "Merge these .eml files into one .mbox",
+      "Draft a reply to the latest message from Ana in this mailbox"
+    ],
+    "brandColor": "#1E5BD8",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": []
+  }
+}

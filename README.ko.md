@@ -25,6 +25,11 @@
 | **SoundCraft Bridge** (`soundcraft-mcp-server`) | 음악과 오디오: 오디오 파일과 신스 또는 드럼 노트로 만드는 멀티트랙 곡, 효과, 버스, LUFS를 잰 믹스다운, 스템, MIDI, 오디오 처리; WAV, AIFF, FLAC | [SoundCraft](https://github.com/storytold/soundcraft) + Node.js ≥ 20 |
 | **DeckCraft Bridge** (`deckcraft-mcp-server`) | 프레젠테이션: 글머리 기호, 그림, 차트, 표, 노트가 있는 슬라이드, 테마, 전환, 찾기 및 바꾸기; PowerPoint pptx, pdf, 이미지 | [DeckCraft](https://github.com/storytold/deckcraft) + Node.js ≥ 20 |
 | **GridCraft Bridge** (`gridcraft-mcp-server`) | 스프레드시트: 살아 있는 수식이 있는 시트, 표, 서식, 조건부 서식, 차트와 피벗 테이블, 계산된 값; xlsx, csv, json, html, pdf | [GridCraft](https://github.com/storytold/gridcraft) + Node.js ≥ 20 |
+| **FigCraft Bridge** (`figcraft-mcp-server`) | 인터페이스 디자인: 오토 레이아웃 프레임, 텍스트, 도형, 컴포넌트와 인스턴스, 수정까지 하는 디자인 리뷰; PNG, JPG, SVG, PDF, WEBP, .figcraft | [FigCraft](https://github.com/storytold/figcraft) + Node.js ≥ 20 |
+| **AniCraft Bridge** (`anicraft-mcp-server`) | 2D 애니메이션: 이징 키프레임 트윈으로 움직이는 도형과 텍스트, Animate .fla 파일; GIF, MP4, WebM, APNG, WebP, HTML, Lottie, 스프라이트 시트 | [AniCraft](https://github.com/storytold/anicraft) + Node.js ≥ 20 |
+| **TextureCraft Bridge** (`texturecraft-mcp-server`) | 3D 텍스처링: 메시에 채우기, 패턴, 내장 머티리얼, 이미지와 데칼, 구운 맵; glTF, Unreal, Unity, Blender, Godot용 텍스처; glb, obj, usdz | [TextureCraft](https://github.com/storytold/texturecraft) + Node.js ≥ 20 |
+| **MaterialCraft Bridge** (`materialcraft-mcp-server`) | PBR 머티리얼: 사진이나 값으로 생성, Substance Designer .sbs 패키지를 텍스처 맵으로 계산, .mcmat, 3D 렌더링 | [MaterialCraft](https://github.com/storytold/materialcraft) + Node.js ≥ 20 |
+| **MailCraft Bridge** (`mailcraft-mcp-server`) | 메일 파일: 메일함, .eml, .mbox, Outlook .pst 읽기와 검색, 일정과 연락처, 형식 변환, .eml 임시 보관; 절대 보내지 않음 | [MailCraft](https://github.com/UCSLabs/mailcraft) + Node.js ≥ 20 |
 
 ## Codex에 설치
 
@@ -82,6 +87,26 @@ codex plugin add deckcraft-mcp-server@craft
 codex plugin add gridcraft-mcp-server@craft
 ```
 
+```bash
+codex plugin add figcraft-mcp-server@craft
+```
+
+```bash
+codex plugin add anicraft-mcp-server@craft
+```
+
+```bash
+codex plugin add texturecraft-mcp-server@craft
+```
+
+```bash
+codex plugin add materialcraft-mcp-server@craft
+```
+
+```bash
+codex plugin add mailcraft-mcp-server@craft
+```
+
 플러그인은 로컬 Node.js 서버를 시작하므로 `PATH`에 Node.js ≥ 20이 있어야 합니다. 앱이 표준 폴더에 없다면 해당 변수(예: `DESIGNCRAFT_DIR`)를 시스템 환경 변수로 설정하세요.
 
 ## DeepSeek Harness
@@ -132,6 +157,26 @@ github:jhonsu01/craft-marketplace#path:/plugins/deckcraft-mcp-server
 github:jhonsu01/craft-marketplace#path:/plugins/gridcraft-mcp-server
 ```
 
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/figcraft-mcp-server
+```
+
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/anicraft-mcp-server
+```
+
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/texturecraft-mcp-server
+```
+
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/materialcraft-mcp-server
+```
+
+```text
+github:jhonsu01/craft-marketplace#path:/plugins/mailcraft-mcp-server
+```
+
 Harness는 아직 플러그인을 자동 업데이트하지 않습니다. 업데이트하려면 제거 후 다시 설치하세요.
 
 ## 업데이트
@@ -161,6 +206,11 @@ Claude Desktop, SunsamCode 등 `.mcpb`를 지원하는 프로그램: 각 커넥�
 - **SoundCraft Bridge**: [soundcraft-mcp-server.mcpb](https://github.com/jhonsu01/soundcraft-mcp-server/releases/latest/download/soundcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/soundcraft-mcp-server)
 - **DeckCraft Bridge**: [deckcraft-mcp-server.mcpb](https://github.com/jhonsu01/deckcraft-mcp-server/releases/latest/download/deckcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/deckcraft-mcp-server)
 - **GridCraft Bridge**: [gridcraft-mcp-server.mcpb](https://github.com/jhonsu01/gridcraft-mcp-server/releases/latest/download/gridcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/gridcraft-mcp-server)
+- **FigCraft Bridge**: [figcraft-mcp-server.mcpb](https://github.com/jhonsu01/figcraft-mcp-server/releases/latest/download/figcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/figcraft-mcp-server)
+- **AniCraft Bridge**: [anicraft-mcp-server.mcpb](https://github.com/jhonsu01/anicraft-mcp-server/releases/latest/download/anicraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/anicraft-mcp-server)
+- **TextureCraft Bridge**: [texturecraft-mcp-server.mcpb](https://github.com/jhonsu01/texturecraft-mcp-server/releases/latest/download/texturecraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/texturecraft-mcp-server)
+- **MaterialCraft Bridge**: [materialcraft-mcp-server.mcpb](https://github.com/jhonsu01/materialcraft-mcp-server/releases/latest/download/materialcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/materialcraft-mcp-server)
+- **MailCraft Bridge**: [mailcraft-mcp-server.mcpb](https://github.com/jhonsu01/mailcraft-mcp-server/releases/latest/download/mailcraft-mcp-server.mcpb) · [repo](https://github.com/jhonsu01/mailcraft-mcp-server)
 
 ## 라이선스
 
