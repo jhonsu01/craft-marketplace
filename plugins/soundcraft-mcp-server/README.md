@@ -29,7 +29,7 @@ Sibling of [designcraft-mcp-server](https://github.com/jhonsu01/designcraft-mcp-
 
 | OS | SoundCraft package to install | Where the server finds it (no setup needed) | Status |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI or portable zip | `C:\Program Files\SoundCraft`, `%LOCALAPPDATA%\Programs\SoundCraft`, `PATH` | ✅ Verified (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI or portable zip | `C:\Program Files\SoundCraft`, `C:\Program Files\ArtCraft\SoundCraft`, `%LOCALAPPDATA%\Programs\SoundCraft`, `PATH` | ✅ Verified (Windows 11) |
 | **Linux** (x86_64, aarch64, riscv64) | `.deb`, `.rpm` or `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/soundcraft/bin`, `~/.local/bin`, `PATH` | ✅ Verified (Debian 12, headless) |
 | **macOS** 11+ (Apple silicon and Intel) | `.dmg` (the app) **plus** `soundcraft-cli-<version>-macos-universal.zip` | `/Applications/SoundCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Supported, not yet tested on a Mac |
 
@@ -94,7 +94,7 @@ Times are **seconds**; notes are in **beats** (quarter notes) from the start of 
 
 ## Requirements
 
-- **SoundCraft** with `soundcraft-cli` (tested with **0.6.1**); see [Platforms](#platforms)
+- **SoundCraft** with `soundcraft-cli` (tested with **0.21.0**); see [Platforms](#platforms)
 - Node.js ≥ 20 (bundled with Claude Desktop for `.mcpb` installs)
 
 ## Installation
@@ -173,7 +173,7 @@ npm run pack:codex  # Codex / DeepSeek Harness plugin zip
 Linux test in Docker (unpack `soundcraft-<version>-linux-x86_64.tar.gz` first):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/soundcraft-0.6.1-linux-x86_64:/opt/soundcraft:ro" -e SOUNDCRAFT_DIR=/opt/soundcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/soundcraft-0.21.0-linux-x86_64:/opt/soundcraft:ro" -e SOUNDCRAFT_DIR=/opt/soundcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## License

@@ -29,7 +29,7 @@ Sibling of [photocraft-mcp-server](https://github.com/jhonsu01/photocraft-mcp-se
 
 | OS | LightCraft package to install | Where the server finds it (no setup needed) | Status |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI or portable zip | `C:\Program Files\LightCraft`, `%LOCALAPPDATA%\Programs\LightCraft`, `PATH` | ✅ Verified (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI or portable zip | `C:\Program Files\LightCraft`, `C:\Program Files\ArtCraft\LightCraft`, `%LOCALAPPDATA%\Programs\LightCraft`, `PATH` | ✅ Verified (Windows 11) |
 | **Linux** (x86_64, aarch64) | `.deb`, `.rpm` or `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/lightcraft/bin`, `~/.local/bin`, `PATH` | ✅ Verified (Debian 12, headless) |
 | **macOS** 11+ (Apple silicon and Intel) | `.dmg` (the app) **plus** `lightcraft-cli-<version>-macos-universal.zip` | `/Applications/LightCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Supported, not yet tested on a Mac |
 
@@ -91,7 +91,7 @@ Positions (crop rectangles, mask points, spots) are **normalized 0..1 from the t
 
 ## Requirements
 
-- **LightCraft** with `lightcraft-cli` (tested with **0.4.0**); see [Platforms](#platforms)
+- **LightCraft** with `lightcraft-cli` (tested with **0.22.0**); see [Platforms](#platforms)
 - Node.js ≥ 20 (bundled with Claude Desktop for `.mcpb` installs)
 
 ## Installation
@@ -166,7 +166,7 @@ npm run pack:codex  # Codex plugin zip
 Linux test in Docker (unpack `lightcraft-<version>-linux-x86_64.tar.gz` first):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/lightcraft-0.4.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/lightcraft-0.22.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## License
